@@ -1,0 +1,280 @@
+
+\documentclass[a4,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{multicol}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage{tabularx}
+\hypersetup{colorlinks=true,urlcolor=black}
+\usepackage[11pt]{moresize}
+\usepackage{setspace}
+\usepackage{fontspec}
+\usepackage[inline]{enumitem}
+\usepackage{array}
+\newcolumntype{P}[1]{>{\centering\arraybackslash}p{#1}}
+\usepackage{anyfontsize}
+\usepackage{caption}
+
+
+\usepackage{xcolor}
+\pagecolor{lightgray!5}
+
+%%%% Set Margins
+\usepackage[margin=1cm]{geometry}
+
+%%%% Set Fonts
+\setmainfont[
+    BoldFont=SourceSansPro-Semibold.otf, %SourceSansPro-Bold.otf
+    ItalicFont=SourceSansPro-RegularIt.otf
+]{SourceSansPro-Regular.otf}
+\setsansfont{SourceSansPro-Semibold.otf}
+
+\pagestyle{fancy}
+\fancyhf{} 
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+\definecolor{UI_blue}{HTML}{0E1219}
+
+\usepackage[style=nature, maxbibnames=3]{biblatex}
+\addbibresource{Publications.bib}
+
+\renewcommand*{\mkbibnamegiven}[1]{%
+\ifitemannotation{highlight}
+{\textbf{#1}}
+{#1}}
+
+\renewcommand*{\mkbibnamefamily}[1]{%
+\ifitemannotation{highlight}
+{\textbf{#1}}
+{#1}}
+
+\titleformat{\section}{
+\color{UI_blue} \scshape \raggedright \large 
+}{}{0em}{}[\vspace{-10pt} \hrulefill \vspace{-6pt}]
+
+\newcommand{\subtext}[1]{
+#1\par\vspace{-0.2cm}}
+
+\setlist[itemize]{align = parleft, left = 0pt..1em}
+
+\newenvironment{zitemize}{
+\begin{itemize}\itemsep0pt \parskip0pt \parsep1pt}
+{\end{itemize}\vspace{-0.5cm}}
+
+\newcommand{\hskills}[1]{
+\textbf{\bfseries #1} }
+
+\titleformat{\subsection}{\vspace{-0.1cm} 
+\bfseries \fontsize{11pt}{2cm}}{}{0em}{}[\vspace{-0.2cm}]
+
+\begin{document}
+
+\begin{center}
+    % \begin{minipage}[b]{0.24\textwidth}
+    %        \href{mailto:bhashyam.anirudh@gmail.com}{\large bhashyam.anirudh@gmail.com} 
+    %        \vspace{0.1cm}
+    % \end{minipage}% 
+    \begin{minipage}[b]{0.5\textwidth}
+            \centering
+            {\href{https://www.linkedin.com/in/anirudh-bhashyam/}{\Large A\;N\;I\;R\;U\;D\;H\;\;B\;H\;A\;S\;H\;Y\;A\;M}} \\ %
+            \vspace{0.1cm}
+    \end{minipage}% 
+\vspace{-0.15cm} 
+% {\color{UI_blue} \hrulefill}
+\end{center}
+\vspace{-0.2cm}
+
+
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  WORK EXPERIENCE
+%%%%%%% --------------------------------------------------------------------------------------
+\section{Experience}
+
+\subsection*{Senior Scientist --- Computational Biology \hfill Feb 2023 --- Present} 
+\subtext{PopVax \hfill Hyderabad, India} 
+    \begin{zitemize}
+        \item 
+            Working on mRNA vaccines/therapeutics for viral, bacterial pathogens and immunotherapies. 
+        \item
+            Secured a competitive \$2M BARDA grant through the Patch Forward Prize to advance the Influenza vaccine program under my leadership.  
+        \item
+            Implementing a generalized pipeline in Python for protein design putting together existing work from AlphaFold, RFDiffusion etc and implementing custom potentials for the purposes of guiding deep learning models. 
+        \item
+            Using direct alignment from preference data (DAP) to steer models to generate proteins with specific properties.
+        \item
+            Extensive data analysis of HLA allele, population and epitope data for picking suitable candidate peptides for T cell activation.
+        \item 
+            Built pipelines using Python and Google APIs for data analysis.
+    \end{zitemize}
+
+\subsection*{Data Analyst \hfill Feb 2022 --- Nov 2022} 
+\subtext{Centre for Organismal Studies \hfill Heidelberg, Germany} 
+    \begin{zitemize}
+        \item 
+            Worked on a project led by the Centre for Organismal Studies and the European Bioinformatics Institute. 
+        \item 
+            Assisted in analyzing and detecting heart rate from fish embryo images using Fourier analysis. 
+        \item 
+            Developed an application in Python to analyze quality control parameters using a decision tree to evaluate appropriate thresholds for the parameters. 
+        \item
+            Developed an application in Python to evaluate and compare annotated heart embryo images and regions of interest recognised by the detection software. 
+        \item
+            Performed statistical analysis of the current version of the heart rate software. Including but not limited to distribution analysis of the number of frames used per video, correlation analysis of the heart rate (and error) with the quality control parameters and the effect of limiting the number of frames used in a video on the predicted heart rate.
+    \end{zitemize}
+
+\subsection*{Business Analyst \hfill Jul 2021 --- Jan 2022} 
+\subtext{ITER \hfill Saint-Paul-lez-Durance, France} 
+    \begin{zitemize}
+        \item 
+            Designed a data model for assets managed and produced by the IT team. Performed a cost benefit analysis of the data to enable efficient handling of issues and design of new products. 
+            
+        \item 
+            Analysed budget allocated for projects initiated by the IT team  and developed a Python application to predict initiation budget for projects. 
+            
+        \item
+            Mined data from Splunk and developed a dashboard for Jira usage using Splunk. Aided in reducing license costs by 140,000 €.
+    \end{zitemize}
+
+
+% \subsection*{SDE Intern \hfill Apr 2021 --- Sep 2021} 
+% \subtext{Ruprecht karls Universität Heidelberg \hfill Heidelberg, Germany} 
+%     \begin{zitemize}
+%         \item 
+%             Designed an interface in C++ to analyse and visualise vector geological data (rivers and basins). Data procured from HydroSHEDS. 
+        
+%         \item 
+%             Interface was used in conjunction with GDAL to analyse geological data for a thesis.
+%         \item
+%             \href{https://github.com/ssciwr/hydrosheds-cpp-api}{https://github.com/ssciwr/hydrosheds-cpp-api}
+%     \end{zitemize}
+    
+\subsection*{Co-Founder and Director \hfill Aug 2019 --- Present} 
+\subtext{Neer Treatment Solutions \hfill New Delhi, India} 
+    \begin{zitemize}
+        \item 
+            Founded a company that designs machines to remove solid waste from flowing water.
+        \item
+            Successfully implemented and tested a prototype on a drain in New Delhi.
+        \item 
+            Successfully patented the product (IN201911030115).
+    \end{zitemize}
+
+% \subsection*{Research Intern \hfill Aug 2018 --- Sep 2018} 
+% \subtext{Tech Abhyaas \hfill New Delhi, India} 
+%     \begin{zitemize}
+%         \item 
+%             Learnt basic data analysis using excel and designed a bill splitting application using VBA in Excel. 
+%         \item 
+%             Qualitative research on artificial intelligence. 
+%     \end{zitemize}
+    
+% \subsection*{Research Intern \hfill Jun 2016 --- Jul 2016} 
+% \subtext{CERN \hfill Geneva, Switzerland} 
+%     \begin{zitemize}
+%         \item 
+%           Attended Lectures on the Standard Model, Antimatter quantum interactions, Proton Therapy and Cosmology.
+            
+%         \item 
+%             Learnt the operation of the LHC and its different segments.
+%     \end{zitemize}
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  ACADEMIC PROJECTS
+%%%%%%% --------------------------------------------------------------------------------------
+\section{Projects} %% (Or "Research", select as appropriate)
+
+%%% ----- Best way to write items (Credit - FAANGPath)
+        % \item Achieved X\% growth for XYZ using A, B, and C skills.
+        % \item Led XYZ which led to X\% of improvement in ABC
+        % \item Developed XYZ that did A, B, and C using X, Y, and Z. 
+
+
+%%%%%%% ----------------------------------- Role 1 ----------------------------------- %%%%%%%
+\subsection*{ProteinMPNN DPO \hfill April 2025 --- June 2025} 
+    \begin{zitemize}
+        \item 
+            Implemented Direct Preference Optimization (DPO) on ProteinMPNN using AF2 as a preference oracle.
+        \item 
+            \href{https://github.com/anirudhbhashyam/proteinmpnn-dpo}{https://github.com/anirudhbhashyam/proteinmpnn-dpo}.
+    \end{zitemize}
+
+\subsection*{Alphaclustering \hfill June 2022 --- Jan 2023} 
+    \begin{zitemize}
+        \item 
+            Implemented a generalized clustering framework for point clouds in arbitrary dimensions using Alpha complexes.
+        \item 
+            \href{https://github.com/anirudhbhashyam/alpha-clustering}{https://github.com/anirudhbhashyam/alpha-clustering}.
+    \end{zitemize}
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  EDUCATION
+%%%%%%% --------------------------------------------------------------------------------------
+
+\section{Education}
+\subsection*{Master of Science, Scientific Computing, {\normalsize \normalfont Ruprecht Karls Universit\"at Heidelberg} \hfill Nov 2020 --- March 2023} 
+\vspace{0.1cm}
+\subsection*{Bachelor of Science (Hons.), Mathematics, {\normalsize \normalfont University of Delhi} \hfill Jul 2017 --- Aug 2020} 
+\vspace{0.2cm}
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  SKILLS
+%%%%%%% --------------------------------------------------------------------------------------
+
+\section{Technical Skills}
+\begin{tabular}{p{11em} p{1em} p{43em}}
+    \hskills{Programming}&  &  Python (advanced), C++ (advanced), Mathematica (advanced) \\
+    \hskills{Other} &  & Machine learning, Transformers, Protein design, Data analysis, Project management \\
+    \hskills{Languages} &  & Hindi (native), Tamil (intermediate), English (native), German (proficient) \\
+\end{tabular}
+\vspace{-0.2cm}
+
+
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  VOLUNTEER EXPERIENCE
+%%%%%%% --------------------------------------------------------------------------------------
+% \section{Volunteer (or LEADERSHIP) Experience}
+
+%%%%%%% ----------------------------------- Role 6 ----------------------------------- %%%%%%%
+% \subsection*{Position, Org \hfill Mon yyyy --- Mon yyyy} 
+%     \begin{zitemize}
+            % \item \textbf{Short Project Title.} {Build a project that does something and had quantified success using A, B, and C.}
+%     \end{zitemize}
+
+
+%%%%%%% ----------------------------------- Role 6 ----------------------------------- %%%%%%%
+% \subsection*{Position, Org \hfill Mon yyyy --- Mon yyyy} 
+%     \begin{zitemize}
+            % \item \textbf{Short Project Title.} {Build a project that does something and had quantified success using A, B, and C.}
+%     \end{zitemize}
+
+
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  PUBLICATIONS
+%%%%%%% --------------------------------------------------------------------------------------
+
+
+%%%%%%% --------------------------------------------------------------------------------------
+%%%%%%%  AWARDS & HONORS
+%%%%%%% --------------------------------------------------------------------------------------
+
+%%%%%%% ---------------------------- END DOC HERE ---------------------------- %%%%%%% 
+\end{document}
